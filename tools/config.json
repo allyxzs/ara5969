@@ -1,0 +1,33 @@
+{
+ "n": 5969,
+ "name": "Milk & Artisan Cheese Curator",
+ "function": "Milk-to-cheese yield calculator",
+ "palette": "#ee964b",
+ "layout": "rail",
+ "port": 59690,
+ "defaults": [
+  56.0,
+  14.0,
+  2.0,
+  9.0
+ ],
+ "result": [
+  42.0,
+  4.67,
+  32.0,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (dairy tasks)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M24 78 a38 30 0 0 1 72 0 Z\" fill=\"none\" stroke=\"#ee964b\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M16 92 h88\" stroke=\"#ee964b\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"48\" cy=\"66\" r=\"5\" fill=\"none\" stroke=\"#ee964b\" stroke-width=\"4\"/><circle cx=\"72\" cy=\"58\" r=\"4\" fill=\"none\" stroke=\"#ee964b\" stroke-width=\"4\"/></svg>"
+}
