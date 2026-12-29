@@ -1,0 +1,10 @@
+name: ara5969
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Milk & Artisan Cheese Curator — Milk-to-cheese yield calculator (ARA 5969, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5969:
+    main: src/main.cr
